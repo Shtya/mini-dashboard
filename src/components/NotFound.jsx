@@ -13,7 +13,7 @@ const NotFound = () => {
       <h1 className='text-6xl font-extrabold text-gray-800 mb-2 tracking-tight'>404</h1>
       <p className='text-lg text-gray-600 mb-8'>Oops! The page you are looking for doesn’t exist.</p>
 
-      <Button onClick={() => (window.location.href = '/')} className='w-fit px-6 py-3 text-lg font-medium rounded-full shadow-lg'>
+      <Button onClick={() => (window.location.href = '/')} className='!w-fit px-6 py-3 text-lg font-medium rounded-full shadow-lg'>
         Back to Dashboard
       </Button>
     </div>
