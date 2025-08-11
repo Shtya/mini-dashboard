@@ -5,8 +5,7 @@ import Pagination from '../components/Pagination';
 import { AuthContext } from '../context/AuthContext';
 import Spinner from '../components/Spinner';
 import toast from 'react-hot-toast';
-import AOS from 'aos';
-import 'aos/dist/aos.css';
+
 import { Button } from '../components/atoms/Button';
 import { Input } from '../components/atoms/Input';
 import Select from '../components/atoms/Select';
@@ -20,14 +19,7 @@ export default function Dashboard() {
   const [page, setPage] = useState(1);
   const perPage = 5;
 
-  useEffect(() => {
-AOS.init({
-  duration: 700,
-  once: true,
-  easing: 'ease-in-out',
-  offset: -8000 
-});
-  }, []);
+
 
   const cities = useMemo(() => {
     if (!data) return [];

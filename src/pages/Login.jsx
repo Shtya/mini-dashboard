@@ -58,7 +58,7 @@ export default function Login() {
 
   <form 
     onSubmit={handleSubmit} 
-    className="relative z-10 w-full max-w-md bg-white rounded-3xl p-8 shadow-xl border border-gray-100 transition-all duration-300 hover:shadow-2xl hover:border-gray-200"
+    className="relative z-10 w-full max-w-md bg-white rounded-xl p-8 shadow-sm border border-gray-200 transition-all duration-300 hover:shadow-2xl hover:border-gray-300"
     data-aos="fade-up"
     data-aos-offset="200"
   >
